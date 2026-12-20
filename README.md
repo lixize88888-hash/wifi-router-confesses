@@ -1,8 +1,8 @@
 # Wi-Fi Router Confesses
 
-![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg) ![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/lixize88888-hash/wifi-router-confesses/rank.svg) ![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/lixize88888-hash/wifi-router-confesses/reward.svg)
+[![make.fun](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68) [![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/lixize88888-hash/wifi-router-confesses/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68) [![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68/lixize88888-hash/wifi-router-confesses/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
-Bounty: https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68
+Bounty: [https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-wi-fi-router-25586e68)
 
 A one-line confession from a Wi-Fi router on its nightly break, written by `main.py` to `entry.txt`.
 
